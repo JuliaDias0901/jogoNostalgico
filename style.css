@@ -1,0 +1,26 @@
+:root { --primary: #8b45c8; --secondary: #c077ff; --accent: #cfcad1; --bg: #050508; }
+body { background: var(--bg); color: white; margin: 0; overflow: hidden; font-family: sans-serif; }
+
+#hud-pro {
+    display: flex; justify-content: space-around; padding: 20px;
+    background: rgba(0,0,0,0.8); border-bottom: 2px solid var(--primary);
+}
+
+.label { font-size: 0.8rem; color: var(--accent); display: block; }
+.value { font-size: 1.5rem; color: var(--secondary); font-weight: bold; }
+
+#player-plane { position: absolute; bottom: 40px; font-size: 4rem; z-index: 10; filter: drop-shadow(0 0 10px var(--primary)); }
+.bullet { position: absolute; width: 4px; height: 30px; background: var(--secondary); box-shadow: 0 0 10px var(--secondary); }
+.enemy-plane { position: absolute; font-size: 3rem; transform: rotate(180deg); transition: filter 0.1s; }
+.boss { font-size: 6rem; filter: hue-rotate(90deg) drop-shadow(0 0 20px red); }
+
+.glass-panel {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    background: rgba(15, 15, 20, 0.95); padding: 40px; border: 2px solid var(--primary);
+    border-radius: 15px; text-align: center; z-index: 1000;
+}
+
+.pro-btn { background: var(--primary); border: none; color: white; padding: 10px 20px; cursor: pointer; border-radius: 5px; font-weight: bold; }
+.hidden { display: none; }
+#rank-list { list-style: none; padding: 0; margin: 20px 0; }
+#rank-list li { padding: 5px; border-bottom: 1px solid #333; }

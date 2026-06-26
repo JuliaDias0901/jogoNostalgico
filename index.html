@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>VELO | Sky Combat Elite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="fireworks-container"></div>
+    <main id="game-viewport">
+        <header id="hud-pro">
+            <div class="hud-group">
+                <span class="label">PONTOS</span>
+                <span id="score" class="value">0</span>
+            </div>
+            <div class="hud-group">
+                <span class="label">VIDAS</span>
+                <span id="lives" class="value">3</span>
+            </div>
+            <div class="hud-group">
+                <span class="label">MUNIÇÃO</span>
+                <span id="ammo" class="value highlight">5/5</span>
+            </div>
+            <nav class="hud-controls">
+                <button class="pro-btn" onclick="toggleRank()">RANKING</button>
+                <button class="pro-btn" id="pause-btn" onclick="togglePause()">PAUSAR</button>
+            </nav>
+        </header>
+
+        <section id="combat-field">
+            <div id="player-plane">🛩️</div>
+        </section>
+
+      <aside id="leaderboard" class="hidden glass-panel">
+    <h2>TOP ACES</h2>
+    <ul id="rank-list"></ul>
+    <button class="pro-btn" style="width:100%; margin-top:10px; background: #ff4d4d;" onclick="clearRank()">APAGAR TUDO</button>
+    <button class="pro-btn" style="width:100%; margin-top:10px" onclick="toggleRank()">FECHAR</button>
+      </aside>
+
+        <div id="game-over-screen" class="glass-panel" style="display: none;">
+            <h1>MISSÃO FALHOU</h1>
+            <p>Score Final: <span id="final-score">0</span></p>
+            <input type="text" id="player-name" placeholder="SEU NOME" maxlength="10">
+            <button class="pro-btn" style="width:100%; margin-top:15px" onclick="saveScore()">SALVAR E REINICIAR</button>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
